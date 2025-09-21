@@ -1,0 +1,19 @@
+# SuperFeat Requirements
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+pillow>=9.0.0
+
+# Data processing
+tqdm>=4.65.0
+
+# Training utilities
+tensorboard>=2.11.0
+
+# Optional for better performance
+einops>=0.6.0
+
+# For DINOv3 models (if using pretrained weights)
+# Note: The actual DINOv3 implementation is already in the dinov3/ folder
